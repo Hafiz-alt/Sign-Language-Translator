@@ -13,6 +13,10 @@ A camera-based Indian Sign Language (ISL) alphabet recognizer built with Flask,
 OpenCV, PyTorch transfer learning and ONNX Runtime. It is a **fingerspelling
 demonstrator**, not a continuous word- or sentence-level ISL translator.
 
+![Local ISL app interface with camera off](docs/app-demo.jpg)
+
+*Actual local application screenshot (camera off, no recognition result implied).*
+
 ## Run the existing model locally
 
 Prerequisites: Python 3.12 (matching the Dockerfile), Git, and [Git LFS](https://git-lfs.com/).
@@ -82,7 +86,9 @@ recognition accuracy with human signers.
 
 Verified locally on 31 Dec 2026: **7 tests passed** with the bundled model on
 Linux x86-64 / Python 3.12.16, ONNX Runtime 1.32.0, OpenCV headless 5.1.0.95,
-NumPy 2.6.0 and Flask 3.1.3.
+NumPy 2.6.0 and Flask 3.1.3. The homepage and Launch App control were also
+verified in a local Chromium session; the interface opened with camera off and
+no JavaScript exceptions.
 
 ## Prepare and train (optional)
 
